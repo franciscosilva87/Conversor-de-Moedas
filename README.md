@@ -19,4 +19,4 @@ src="https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04a
  
 <img 
 width="400"
-src="https://github.com/franciscosilva87/projeto-cronometro/blob/main/cronometro.png?raw=true" />
+src="https://github.com/franciscosilva87/Conversor-de-Moedas/blob/master/assets/Conversor%20de%20Moedas.png?raw=true" />
