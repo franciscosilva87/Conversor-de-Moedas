@@ -1,0 +1,128 @@
+* {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    outline: none;
+}
+
+body {
+    background:#772FD3;
+}
+
+main {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom:20px;
+
+}
+.box-1{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.box-1 h2{
+    font-weight: 900;
+    margin-bottom: 5px;
+    color:#ffff;
+}
+
+.imagem {
+    width: 220px;
+    margin: 20px auto 5px auto;
+
+}
+
+/*Por padrão div,main, section -> são display block*/
+.container {
+    width: 375px;
+    height: 740px;
+    background: #f4f4f4;
+    border-radius: 20px;
+    padding: 44px 24px 23px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+label {
+    font-size: 22px;
+    color: #777777;
+
+}
+
+.container select, input{
+    width: 100%;
+    height: 72px;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 0%;
+    border-radius: 4px;
+    border: #77777762 solid 1px;
+    appearance: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.container select option {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 18px;
+    color: #000000da;
+}
+
+section img {
+    width: 44px;
+    height: 44px;
+}
+button{
+    width: 100%;
+    height: 48px;
+    border: none;
+    background: #5d33b1;
+    border-radius: 5px;
+    color: #ffff;
+    font-size: 18px;
+    font-weight: 700;
+}
+button:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+button:active{
+    opacity: 0.6;
+}
+
+section{
+    border-radius: 20px;
+    border: 1px solid #772FD3;
+    margin-top: 10px;
+    display: flex;
+    flex-direction:column;
+    align-items: center;
+    gap:15px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.currency-box{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.currency{
+    font-size: 15px;
+    font-weight: 400;
+    color: #777777;
+    margin-top: 5px;
+}
+
+.currency-value{
+    font-size: 20px;
+    font-weight: 700;
+    color:#555555;
+}
