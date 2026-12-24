@@ -1,5 +1,5 @@
 <h1>Projeto Conversor de Moedas</h1>
-<h2>Esse projeto foi desenvolvido na Formação <a href="">DEVCLUB</a> para
+<h2>Esse projeto foi desenvolvido na Formação DEVCLUB <a href="https://conversor-de-moedas-lemon-sigma.vercel.app/">VerProjeto</a> para
   aprender funcionalidades do JavaScript.
 </h2>
 <h3>### 🤖 Tecnologias Utilizadas</h3>
